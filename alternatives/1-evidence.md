@@ -4,7 +4,7 @@
 
 I lead the [`git` gem](https://github.com/ruby-git/ruby-git), Ruby's interface to the git command line. It has about 219 million
 downloads as of December 2026. Since leaving Yahoo in August 2024, I have released four
-major versions of it and written new tools in Ruby, Go, and TypeScript.
+major versions of it and written new tools in Ruby and TypeScript.
 
 I am open to full-time and consulting work. Reach me on
 [LinkedIn](LINKEDIN_URL).
@@ -16,21 +16,20 @@ Each skill below links to public work that shows it.
 | Skill | Evidence |
 | ----- | -------- |
 | **Ruby API design** | I replaced the core classes of the `git` gem in [version 5](https://github.com/ruby-git/ruby-git/releases/tag/v5.0.0) and wrote the [upgrade guide](https://github.com/ruby-git/ruby-git/blob/main/UPGRADING.md) for its users. |
-| **Testing** | I wrote three testing gems: [simplecov-rspec](https://github.com/main-branch/simplecov-rspec), [rspec-path_matchers](https://github.com/main-branch/rspec-path_matchers), and [yard_example_test](https://github.com/main-branch/yard_example_test). |
+| **Testing** | I maintain three testing gems: [yard_example_test](https://github.com/main-branch/yard_example_test), which runs documentation examples as tests, [simplecov-rspec](https://github.com/main-branch/simplecov-rspec), and [rspec-path_matchers](https://github.com/main-branch/rspec-path_matchers). |
 | <img src="../images/github.png" alt="" height="16"> **CI/CD and release automation** | The `git` gem had 52 stable releases between September 2024 and December 2026. I wrote up [the release process](../_posts/2025-04-16-continuous-delivery-for-ruby-gems.md). |
 | **Cross-platform work** | [process_executer](https://github.com/main-branch/process_executer) is tested on Linux and Windows, with MRI and JRuby. My [macOS](https://github.com/jcouball/mac-dev-config), [Windows](https://github.com/jcouball/windows-dev-config), and [Ubuntu](https://github.com/jcouball/ubuntu-dev-config) machines are each configured from a repository. |
-| **Go** | [chezroot](https://github.com/main-branch/chezroot) manages root-owned files with chezmoi. |
+| **Working with coding agents** | [agent-plugins](https://github.com/jcouball/agent-plugins) holds the skills I write for Claude Code. A project can override any skill without forking it. Tests, review, and CI decide what I merge. |
 | **TypeScript** | [mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens) is a VS Code extension, tested on Linux, macOS, and Windows. |
-| **Working with coding agents** | [agent-plugins](https://github.com/jcouball/agent-plugins) holds the skills I write for Claude Code. Tests, review, and CI decide what I merge. |
 | <img src="../images/sheets.png" alt="" height="16"> **Google Sheets** | [sheets_v4](https://github.com/main-branch/sheets_v4) adds helpers to the Google Sheets API. |
 | <img src="../images/sql.png" alt="" height="16"> **SQL** | [mysql_expectations](https://github.com/YahooArchive/mysql_expectations) checks MySQL schemas and data from RSpec. |
 
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
-Go ·
-TypeScript ·
-Shell ·
-PowerShell ·
+<img src="../images/go.svg" alt="" height="16"> Go ·
+<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
+<img src="../images/shell.svg" alt="" height="16"> Shell ·
+<img src="../images/powershell.svg" alt="" height="16"> PowerShell ·
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
@@ -56,22 +55,19 @@ I lead or own these projects:
 | [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands in a subprocess with timeouts and output capture |
 | [main-branch/track_open_instances](https://github.com/main-branch/track_open_instances) | Finds objects that were never closed, with the call stack that created them |
 | **Testing** | |
+| [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests, so the examples stay correct. Derived from yard-doctest. |
 | [main-branch/simplecov-rspec](https://github.com/main-branch/simplecov-rspec) | Lists the lines, branches, and methods that RSpec did not cover |
 | [main-branch/rspec-path_matchers](https://github.com/main-branch/rspec-path_matchers) | RSpec matchers for files and directory trees |
-| [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests. Derived from yard-doctest. |
-| **Releases and command lines** | |
-| [main-branch/create_github_release](https://github.com/main-branch/create_github_release) | Creates the changelog, branch, PR, and GitHub release for a gem version |
+| **Versions and command lines** | |
 | [main-branch/version_boss](https://github.com/main-branch/version_boss) | Parses, compares, and increments gem versions. Formerly `semverify`. |
 | [main-branch/command_line_boss](https://github.com/main-branch/command_line_boss) | Defines and parses command-line options on top of OptionParser |
-| [main-branch/github_pages_rake_tasks](https://github.com/main-branch/github_pages_rake_tasks) | A rake task that publishes documentation to GitHub Pages |
 | **Google APIs** | |
 | [main-branch/sheets_v4](https://github.com/main-branch/sheets_v4) | Unofficial helpers for the Google Sheets V4 API |
 | [main-branch/drive_v3](https://github.com/main-branch/drive_v3) | Unofficial helpers for the Google Drive V3 API |
 | [main-branch/discovery_v1](https://github.com/main-branch/discovery_v1) | Unofficial helpers for the Google Discovery V1 API |
 | **Beyond Ruby** | |
-| [main-branch/chezroot](https://github.com/main-branch/chezroot) | Go. Manages root-owned files with chezmoi. |
+| [jcouball/agent-plugins](https://github.com/jcouball/agent-plugins) | Claude Code plugins with skills for testing, writing, and GitHub work. A project can override any skill without forking it. |
 | [main-branch/mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens) | TypeScript. A VS Code extension that previews MkDocs snippets. |
-| [jcouball/agent-plugins](https://github.com/jcouball/agent-plugins) | Claude Code plugins with skills for testing, writing, and GitHub work |
 
 I have also contributed to these projects:
 

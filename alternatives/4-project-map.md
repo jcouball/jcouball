@@ -16,13 +16,10 @@ A solid arrow means "depends on". A dotted arrow means "is checked with".
 flowchart LR
   git["<b>git</b><br/>219M downloads"] --> pe["process_executer<br/>23M downloads"]
   pe --> toi["track_open_instances<br/>7.7M downloads"]
-  git -.-> scr["simplecov-rspec"]
   git -.-> yet["yard_example_test"]
+  git -.-> scr["simplecov-rspec"]
   git -.-> yl["yard-lint<br/>(contributor)"]
-  cgr["create_github_release"] --> vb["version_boss"]
-  cgr --> clb["command_line_boss"]
-  cr["chezroot (Go)"] --> cm["chezmoi<br/>(not mine)"]
-  cfg["macOS, Windows, and<br/>Ubuntu configs"] --> cm
+  cfg["macOS, Windows, and<br/>Ubuntu configs"] --> cm["chezmoi<br/>(not mine)"]
 ```
 
 ## What the map shows
@@ -38,18 +35,19 @@ flowchart LR
   [Windows](https://github.com/jcouball/windows-dev-config), and [Ubuntu](https://github.com/jcouball/ubuntu-dev-config)
   machines from repositories.
 
-Two projects stand apart from the map. [mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens)
-is a VS Code extension in TypeScript. [agent-plugins](https://github.com/jcouball/agent-plugins) holds the
-skills I write for coding agents. Tests, review, and CI decide what I merge.
+Two projects stand apart from the map. [agent-plugins](https://github.com/jcouball/agent-plugins) holds the
+skills I write for coding agents, and a project can override any skill without forking it.
+Tests, review, and CI decide what I merge.
+[mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens) is a VS Code extension in TypeScript.
 
 ## Tools I use
 
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
-Go ·
-TypeScript ·
-Shell ·
-PowerShell ·
+<img src="../images/go.svg" alt="" height="16"> Go ·
+<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
+<img src="../images/shell.svg" alt="" height="16"> Shell ·
+<img src="../images/powershell.svg" alt="" height="16"> PowerShell ·
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
@@ -75,22 +73,19 @@ I lead or own these projects:
 | [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands in a subprocess with timeouts and output capture |
 | [main-branch/track_open_instances](https://github.com/main-branch/track_open_instances) | Finds objects that were never closed, with the call stack that created them |
 | **Testing** | |
+| [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests, so the examples stay correct. Derived from yard-doctest. |
 | [main-branch/simplecov-rspec](https://github.com/main-branch/simplecov-rspec) | Lists the lines, branches, and methods that RSpec did not cover |
 | [main-branch/rspec-path_matchers](https://github.com/main-branch/rspec-path_matchers) | RSpec matchers for files and directory trees |
-| [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests. Derived from yard-doctest. |
-| **Releases and command lines** | |
-| [main-branch/create_github_release](https://github.com/main-branch/create_github_release) | Creates the changelog, branch, PR, and GitHub release for a gem version |
+| **Versions and command lines** | |
 | [main-branch/version_boss](https://github.com/main-branch/version_boss) | Parses, compares, and increments gem versions. Formerly `semverify`. |
 | [main-branch/command_line_boss](https://github.com/main-branch/command_line_boss) | Defines and parses command-line options on top of OptionParser |
-| [main-branch/github_pages_rake_tasks](https://github.com/main-branch/github_pages_rake_tasks) | A rake task that publishes documentation to GitHub Pages |
 | **Google APIs** | |
 | [main-branch/sheets_v4](https://github.com/main-branch/sheets_v4) | Unofficial helpers for the Google Sheets V4 API |
 | [main-branch/drive_v3](https://github.com/main-branch/drive_v3) | Unofficial helpers for the Google Drive V3 API |
 | [main-branch/discovery_v1](https://github.com/main-branch/discovery_v1) | Unofficial helpers for the Google Discovery V1 API |
 | **Beyond Ruby** | |
-| [main-branch/chezroot](https://github.com/main-branch/chezroot) | Go. Manages root-owned files with chezmoi. |
+| [jcouball/agent-plugins](https://github.com/jcouball/agent-plugins) | Claude Code plugins with skills for testing, writing, and GitHub work. A project can override any skill without forking it. |
 | [main-branch/mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens) | TypeScript. A VS Code extension that previews MkDocs snippets. |
-| [jcouball/agent-plugins](https://github.com/jcouball/agent-plugins) | Claude Code plugins with skills for testing, writing, and GitHub work |
 
 I have also contributed to these projects:
 
