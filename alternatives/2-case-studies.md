@@ -27,7 +27,7 @@ moved the commands over in steps so the gem kept working throughout.
 the two old classes. An [upgrade guide](https://github.com/ruby-git/ruby-git/blob/main/UPGRADING.md) covers
 the breaking changes, and version 6 followed in October.
 
-### Running subprocesses the same way everywhere
+### Running subprocesses reliably
 
 **Problem.** The `git` gem runs a command for almost everything it does, and
 `Process.spawn` behaves differently across Ruby implementations and operating systems.
@@ -44,8 +44,9 @@ process_executer manages the pipes for you.
 
 When a difference came from a Ruby implementation, I reported it there, or [fixed it in TruffleRuby](https://github.com/truffleruby/truffleruby/pull/2809).
 
-**Result.** The `git` gem now runs its commands through process_executer, which is tested on
-Linux and Windows with MRI and JRuby.
+**Result.** The `git` gem now runs its commands through process_executer. CI tests it with MRI
+on Linux and Windows, and with JRuby and TruffleRuby on Linux. JRuby on Windows isn't
+supported yet because of [bugs in JRuby](https://github.com/main-branch/process_executer/issues/156).
 
 ### <img src="../images/github.png" alt="" height="16"> Releasing without manual steps
 
