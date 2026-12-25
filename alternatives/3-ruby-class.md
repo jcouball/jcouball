@@ -13,6 +13,7 @@ class JamesCouball
       design:    ["Ruby APIs", "breaking changes with an upgrade path"],
       testing:   ["RSpec", "coverage", "documentation that runs as tests"],
       delivery:  ["GitHub Actions", "automated releases"],
+      agents:    ["Claude Code", "GitHub Copilot"],
       platforms: ["Linux", "macOS", "Windows", "MRI", "JRuby", "TruffleRuby"],
       languages: ["Ruby", "SQL", "HTML", "CSS"],
       have_used: ["Go", "JavaScript", "TypeScript", "Python", "Shell", "PowerShell"] # often through coding agents
@@ -50,6 +51,8 @@ I am open to full-time and consulting work. Reach me on
 **Proficient:**
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
+<img src="../images/claude.svg" alt="" height="16"> Claude Code ·
+<img src="../images/copilot.svg" alt="" height="16"> GitHub Copilot ·
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·

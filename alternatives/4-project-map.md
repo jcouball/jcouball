@@ -45,6 +45,8 @@ Tests, review, and CI decide what I merge.
 **Proficient:**
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
+<img src="../images/claude.svg" alt="" height="16"> Claude Code ·
+<img src="../images/copilot.svg" alt="" height="16"> GitHub Copilot ·
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
