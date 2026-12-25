@@ -18,7 +18,7 @@ class JamesCouball
       agents:    ["Claude Code", "GitHub Copilot"],
       platforms: ["Linux", "macOS", "Windows", "MRI", "JRuby", "TruffleRuby"],
       languages: ["Ruby", "Bash/Zsh", "SQL", "HTML", "CSS"],
-      have_used: ["Go", "JavaScript", "TypeScript", "Python", "PowerShell"] # often through coding agents
+      have_used: ["JavaScript", "TypeScript", "Python", "PowerShell", "Go"] # often through coding agents
     }
   end
 
@@ -64,11 +64,11 @@ I am open to full-time and consulting work. Reach me on
 <img src="../images/css.png" alt="" height="16"> CSS
 
 **Have used, often through coding agents:**
-<img src="../images/go.svg" alt="" height="16"> Go ·
 <img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
 <img src="../images/python.png" alt="" height="16"> Python ·
-<img src="../images/powershell.svg" alt="" height="16"> PowerShell
+<img src="../images/powershell.svg" alt="" height="16"> PowerShell ·
+<img src="../images/go.svg" alt="" height="16"> Go
 
 ## Work history
 

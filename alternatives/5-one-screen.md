@@ -32,11 +32,11 @@ I am open to full-time and consulting work. Reach me on
 <img src="../images/css.png" alt="" height="16"> CSS
 
 **Have used, often through coding agents:**
-<img src="../images/go.svg" alt="" height="16"> Go ·
 <img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
 <img src="../images/python.png" alt="" height="16"> Python ·
-<img src="../images/powershell.svg" alt="" height="16"> PowerShell
+<img src="../images/powershell.svg" alt="" height="16"> PowerShell ·
+<img src="../images/go.svg" alt="" height="16"> Go
 
 I love to spend time with family, play piano, and play video games.
 
