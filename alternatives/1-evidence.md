@@ -51,9 +51,10 @@ Delivery Architect and Program Manager, I defined enterprise transformation prog
 helped teams carry them out, and wrote code to combine data from many enterprise
 systems to track them.
 
-Before Yahoo, I was an owner and the CTO of Enable, Inc., a consulting company. Clients
+Before that, I was an owner and the CTO of Enable, Inc., a consulting company. Clients
 outsourced a wide variety of medium-sized projects to us. Cotelligent, a national IT
-consulting company, acquired Enable in 1998, and I stayed on as a project manager.
+consulting company, acquired Enable in 1998, and I stayed on as a project manager
+until I joined Yahoo.
 
 ## Open source
 
