@@ -2,7 +2,7 @@
 
 # James Couball
 
-I lead the [`git` gem](https://github.com/ruby-git/ruby-git), which has about 219 million downloads as of December 2026. The gem
+I lead the [`git` gem](https://github.com/ruby-git/ruby-git), which has over 219 million downloads as of December 2026. The gem
 uses several of my other projects.
 
 I am open to full-time and consulting work. Reach me on
@@ -14,8 +14,8 @@ A solid arrow means "depends on". A dotted arrow means "is checked with".
 
 ```mermaid
 flowchart LR
-  git["<b>git</b><br/>219M downloads"] --> pe["process_executer<br/>23M downloads"]
-  pe --> toi["track_open_instances<br/>7.7M downloads"]
+  git["<b>git</b><br/>219M+ downloads"] --> pe["process_executer<br/>22.9M+ downloads"]
+  pe --> toi["track_open_instances<br/>7.7M+ downloads"]
   git -.-> yet["yard_example_test"]
   git -.-> scr["simplecov-rspec"]
   git -.-> yl["yard-lint<br/>(contributor)"]

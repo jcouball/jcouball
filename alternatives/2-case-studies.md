@@ -3,7 +3,7 @@
 # James Couball
 
 I redesign software that people already depend on, and I automate how it ships. I lead
-the [`git` gem](https://github.com/ruby-git/ruby-git), which has about 219 million downloads as of December 2026.
+the [`git` gem](https://github.com/ruby-git/ruby-git), which has over 219 million downloads as of December 2026.
 
 I am open to full-time and consulting work. Reach me on
 [LinkedIn](LINKEDIN_URL).
@@ -12,7 +12,7 @@ I am open to full-time and consulting work. Reach me on
 
 ### Replacing the core of the git gem
 
-**Problem.** The `git` gem has about 219 million downloads, and more than 700 other gems
+**Problem.** The `git` gem has over 219 million downloads, and more than 700 other gems
 depend on it, so a breaking change affects a lot of code. Its two core classes, `Git::Base`
 and `Git::Lib`, each depended on the other. Users called internal methods because nothing
 marked the public API, and most tests had to run real git commands.

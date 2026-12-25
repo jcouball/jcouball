@@ -5,7 +5,7 @@
 ```ruby
 class JamesCouball
   def role         = "Project lead of the git gem"
-  def downloads    = 219_000_000 # all time, as of December 2026
+  def downloads    = 219_000_000 # and counting, as of December 2026
   def available?   = true        # full-time or consulting
 
   def skills
