@@ -59,7 +59,7 @@ I lead or own these projects:
 | ---------- | ----------- |
 | **Git and subprocesses** | |
 | [ruby-git/ruby-git](https://github.com/ruby-git/ruby-git) | The Ruby `git` gem. I am the project lead. |
-| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and kills any that pass their timeout. Ruby's `Open3` has no timeout. Sends output to any object you can write to, or to several at once. |
+| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and kills any that pass their timeout. Ruby's `Open3` has no timeout. Shows a long command's output as it runs and saves a copy to check or log. |
 | [main-branch/track_open_instances](https://github.com/main-branch/track_open_instances) | Finds objects that were never closed, with the call stack that created them |
 | **Testing** | |
 | [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests, so the examples stay correct. Derived from yard-doctest. |
