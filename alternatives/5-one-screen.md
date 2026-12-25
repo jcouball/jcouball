@@ -6,8 +6,8 @@
 
 **Ruby developer and project lead of the [`git` gem](https://github.com/ruby-git/ruby-git). Twenty years at Yahoo.**
 
-I design Ruby APIs, build test tools, and automate releases. I also write TypeScript,
-and I publish the skills I use with coding agents.
+I design Ruby APIs, build test tools, and automate releases. I also publish the skills I use
+with coding agents.
 
 I am open to full-time and consulting work. Reach me on
 [LinkedIn](LINKEDIN_URL).
@@ -20,18 +20,21 @@ I am open to full-time and consulting work. Reach me on
 | [simplecov-rspec](https://github.com/main-branch/simplecov-rspec) | Lists the code that RSpec did not cover |
 | [agent-plugins](https://github.com/jcouball/agent-plugins) | Coding agent skills for testing, writing, and GitHub work |
 
+**Proficient:**
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
-<img src="../images/go.svg" alt="" height="16"> Go ·
-<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
-<img src="../images/shell.svg" alt="" height="16"> Shell ·
-<img src="../images/powershell.svg" alt="" height="16"> PowerShell ·
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
 <img src="../images/css.png" alt="" height="16"> CSS ·
 <img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/python.png" alt="" height="16"> Python
+
+**Have used, often through coding agents:**
+<img src="../images/go.svg" alt="" height="16"> Go ·
+<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
+<img src="../images/shell.svg" alt="" height="16"> Shell ·
+<img src="../images/powershell.svg" alt="" height="16"> PowerShell
 
 I love to spend time with family, play piano, and play video games.
 

@@ -4,7 +4,7 @@
 
 I lead the [`git` gem](https://github.com/ruby-git/ruby-git), Ruby's interface to the git command line. It has about 219 million
 downloads as of December 2026. Since leaving Yahoo in August 2024, I have released four
-major versions of it and written new tools in Ruby and TypeScript.
+major versions of it, plus new tools in Ruby and TypeScript.
 
 I am open to full-time and consulting work. Reach me on
 [LinkedIn](LINKEDIN_URL).
@@ -20,22 +20,27 @@ Each skill below links to public work that shows it.
 | <img src="../images/github.png" alt="" height="16"> **CI/CD and release automation** | The `git` gem had 52 stable releases between September 2024 and December 2026. I wrote up [the release process](../_posts/2025-04-16-continuous-delivery-for-ruby-gems.md). |
 | **Cross-platform work** | [process_executer](https://github.com/main-branch/process_executer) is tested on Linux and Windows, with MRI and JRuby. My [macOS](https://github.com/jcouball/mac-dev-config), [Windows](https://github.com/jcouball/windows-dev-config), and [Ubuntu](https://github.com/jcouball/ubuntu-dev-config) machines are each configured from a repository. |
 | **Working with coding agents** | [agent-plugins](https://github.com/jcouball/agent-plugins) holds the skills I write for Claude Code. A project can override any skill without forking it. Tests, review, and CI decide what I merge. |
-| **TypeScript** | [mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens) is a VS Code extension, tested on Linux, macOS, and Windows. |
+| **Editor tools** | [mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens) is a VS Code extension in TypeScript, tested on Linux, macOS, and Windows. |
 | <img src="../images/sheets.png" alt="" height="16"> **Google Sheets** | [sheets_v4](https://github.com/main-branch/sheets_v4) adds helpers to the Google Sheets API. |
 | <img src="../images/sql.png" alt="" height="16"> **SQL** | [mysql_expectations](https://github.com/YahooArchive/mysql_expectations) checks MySQL schemas and data from RSpec. |
 
+## Tools I use
+
+**Proficient:**
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
-<img src="../images/go.svg" alt="" height="16"> Go ·
-<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
-<img src="../images/shell.svg" alt="" height="16"> Shell ·
-<img src="../images/powershell.svg" alt="" height="16"> PowerShell ·
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
 <img src="../images/css.png" alt="" height="16"> CSS ·
 <img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/python.png" alt="" height="16"> Python
+
+**Have used, often through coding agents:**
+<img src="../images/go.svg" alt="" height="16"> Go ·
+<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
+<img src="../images/shell.svg" alt="" height="16"> Shell ·
+<img src="../images/powershell.svg" alt="" height="16"> PowerShell
 
 ## Work history
 

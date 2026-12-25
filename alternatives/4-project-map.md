@@ -42,18 +42,21 @@ Tests, review, and CI decide what I merge.
 
 ## Tools I use
 
+**Proficient:**
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
-<img src="../images/go.svg" alt="" height="16"> Go ·
-<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
-<img src="../images/shell.svg" alt="" height="16"> Shell ·
-<img src="../images/powershell.svg" alt="" height="16"> PowerShell ·
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
 <img src="../images/css.png" alt="" height="16"> CSS ·
 <img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/python.png" alt="" height="16"> Python
+
+**Have used, often through coding agents:**
+<img src="../images/go.svg" alt="" height="16"> Go ·
+<img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
+<img src="../images/shell.svg" alt="" height="16"> Shell ·
+<img src="../images/powershell.svg" alt="" height="16"> PowerShell
 
 ## Work history
 
