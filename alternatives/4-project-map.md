@@ -32,7 +32,7 @@ flowchart LR
 * **CI/CD.** <img src="../images/github.png" alt="" height="16"> GitHub Actions releases the gem, with 52 stable releases between September
   2024 and December 2026. [I wrote up the process](../_posts/2025-04-16-continuous-delivery-for-ruby-gems.md).
 * **Cross-platform work.** [process_executer](https://github.com/main-branch/process_executer) runs commands
-  from Ruby and kills any that pass their timeout. It is tested on Linux and Windows. I set up my [macOS](https://github.com/jcouball/mac-dev-config),
+  from Ruby and kills any that pass their timeout. It is tested on Linux, macOS, and Windows. I set up my [macOS](https://github.com/jcouball/mac-dev-config),
   [Windows](https://github.com/jcouball/windows-dev-config), and [Ubuntu](https://github.com/jcouball/ubuntu-dev-config)
   machines from repositories.
 

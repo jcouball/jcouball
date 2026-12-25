@@ -44,9 +44,9 @@ process_executer manages the pipes for you.
 
 When a difference came from a Ruby implementation, I reported it there, or [fixed it in TruffleRuby](https://github.com/truffleruby/truffleruby/pull/2809).
 
-**Result.** The `git` gem now runs its commands through process_executer. CI tests it with MRI
-on Linux and Windows, and with JRuby and TruffleRuby on Linux. JRuby on Windows isn't
-supported yet because of [bugs in JRuby](https://github.com/main-branch/process_executer/issues/156).
+**Result.** The `git` gem now runs its commands through process_executer. It is tested with
+MRI on Linux, macOS, and Windows, and with JRuby and TruffleRuby on Linux and macOS. JRuby
+on Windows isn't supported yet because of [bugs in JRuby](https://github.com/main-branch/process_executer/issues/156).
 
 ### <img src="../images/github.png" alt="" height="16"> Releasing without manual steps
 
