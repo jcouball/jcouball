@@ -14,8 +14,8 @@ class JamesCouball
       testing:   ["RSpec", "coverage", "documentation that runs as tests"],
       delivery:  ["GitHub Actions", "automated releases"],
       platforms: ["Linux", "macOS", "Windows", "MRI", "JRuby", "TruffleRuby"],
-      languages: ["Ruby", "SQL", "HTML", "CSS", "JavaScript", "Python"],
-      have_used: ["Go", "TypeScript", "Shell", "PowerShell"] # often through coding agents
+      languages: ["Ruby", "SQL", "HTML", "CSS", "JavaScript"],
+      have_used: ["Go", "TypeScript", "Python", "Shell", "PowerShell"] # often through coding agents
     }
   end
 
@@ -54,12 +54,12 @@ I am open to full-time and consulting work. Reach me on
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
 <img src="../images/css.png" alt="" height="16"> CSS ·
-<img src="../images/javascript.png" alt="" height="16"> JavaScript ·
-<img src="../images/python.png" alt="" height="16"> Python
+<img src="../images/javascript.png" alt="" height="16"> JavaScript
 
 **Have used, often through coding agents:**
 <img src="../images/go.svg" alt="" height="16"> Go ·
 <img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
+<img src="../images/python.png" alt="" height="16"> Python ·
 <img src="../images/shell.svg" alt="" height="16"> Shell ·
 <img src="../images/powershell.svg" alt="" height="16"> PowerShell
 
