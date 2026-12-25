@@ -69,11 +69,11 @@ review, and CI still decide what I merge.
 <img src="../images/sql.png" alt="" height="16"> SQL ·
 <img src="../images/sheets.png" alt="" height="16"> Google Sheets ·
 <img src="../images/html.png" alt="" height="16"> HTML ·
-<img src="../images/css.png" alt="" height="16"> CSS ·
-<img src="../images/javascript.png" alt="" height="16"> JavaScript
+<img src="../images/css.png" alt="" height="16"> CSS
 
 **Have used, often through coding agents:**
 <img src="../images/go.svg" alt="" height="16"> Go ·
+<img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
 <img src="../images/python.png" alt="" height="16"> Python ·
 <img src="../images/shell.svg" alt="" height="16"> Shell ·
