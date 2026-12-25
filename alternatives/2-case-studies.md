@@ -37,7 +37,7 @@ you wrap one around it, Ruby still waits for the command to finish.
 **Approach.** I moved that work into [process_executer](https://github.com/main-branch/process_executer),
 which takes the same arguments as `Process.spawn` and adds what was missing. It kills a
 command that passes its timeout and raises an error that says how the command failed. It can
-also show a command's output live while capturing the full text for the program to use. When a
+print output as the command produces it and also capture all of it for the program. When a
 difference came from a Ruby implementation, I reported it there, or [fixed it in TruffleRuby](https://github.com/truffleruby/truffleruby/pull/2809).
 
 **Result.** The `git` gem now runs its commands through process_executer, which is tested on
@@ -102,7 +102,7 @@ I lead or own these projects:
 | ---------- | ----------- |
 | **Git and subprocesses** | |
 | [ruby-git/ruby-git](https://github.com/ruby-git/ruby-git) | The Ruby `git` gem. I am the project lead. |
-| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and kills any that pass their timeout. Ruby's `Open3` has no timeout. Shows a command's output live while capturing the full text for your program to use. |
+| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and kills any that pass their timeout. Ruby's `Open3` has no timeout. Can print output as the command produces it and also capture all of it for your program. |
 | [main-branch/track_open_instances](https://github.com/main-branch/track_open_instances) | Finds objects that were never closed, with the call stack that created them |
 | **Testing** | |
 | [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests, so the examples stay correct. Derived from yard-doctest. |
