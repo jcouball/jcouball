@@ -17,12 +17,12 @@ Each skill below links to public work that shows it.
 | ----- | -------- |
 | **Ruby API design** | More than 700 other gems depend on the `git` gem. I replaced its core classes in [version 5](https://github.com/ruby-git/ruby-git/releases/tag/v5.0.0) and wrote the [upgrade guide](https://github.com/ruby-git/ruby-git/blob/main/UPGRADING.md) for its users. |
 | **Testing** | I maintain three testing gems: [yard_example_test](https://github.com/main-branch/yard_example_test), which runs documentation examples as tests, [simplecov-rspec](https://github.com/main-branch/simplecov-rspec), and [rspec-path_matchers](https://github.com/main-branch/rspec-path_matchers). |
-| <img src="../images/github.png" alt="" height="16"> **CI/CD and release automation** | The `git` gem had 52 stable releases between September 2024 and December 2026. I wrote up [the release process](../_posts/2025-04-16-continuous-delivery-for-ruby-gems.md). |
+| **CI/CD and release automation** | The `git` gem had 52 stable releases between September 2024 and December 2026. I wrote up [the release process](../_posts/2025-04-16-continuous-delivery-for-ruby-gems.md). |
 | **Cross-platform work** | [process_executer](https://github.com/main-branch/process_executer) is tested on Linux and Windows, with MRI and JRuby. My [macOS](https://github.com/jcouball/mac-dev-config), [Windows](https://github.com/jcouball/windows-dev-config), and [Ubuntu](https://github.com/jcouball/ubuntu-dev-config) machines are each configured from a repository. |
 | **Working with coding agents** | [agent-plugins](https://github.com/jcouball/agent-plugins) holds the skills I write for Claude Code. A project can override any skill without forking it. Tests, review, and CI decide what I merge. |
 | **Editor tools** | [mkdocs-snippet-lens](https://github.com/main-branch/mkdocs-snippet-lens) is a VS Code extension in TypeScript, tested on Linux, macOS, and Windows. |
-| <img src="../images/sheets.png" alt="" height="16"> **Google Sheets** | [sheets_v4](https://github.com/main-branch/sheets_v4) adds helpers to the Google Sheets API. |
-| <img src="../images/sql.png" alt="" height="16"> **SQL** | [mysql_expectations](https://github.com/YahooArchive/mysql_expectations) checks MySQL schemas and data from RSpec. |
+| **Google Sheets** | [sheets_v4](https://github.com/main-branch/sheets_v4) adds helpers to the Google Sheets API. |
+| **SQL** | [mysql_expectations](https://github.com/YahooArchive/mysql_expectations) checks MySQL schemas and data from RSpec. |
 
 ## Tools I use
 
