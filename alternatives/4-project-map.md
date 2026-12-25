@@ -24,7 +24,8 @@ flowchart LR
 
 ## What the map shows
 
-* **API design.** Version 5 of the `git` gem replaced its core classes, and the
+* **API design.** More than 700 other gems depend on the `git` gem. Version 5 replaced its
+  core classes, and the
   [upgrade guide](https://github.com/ruby-git/ruby-git/blob/main/UPGRADING.md) covers the breaking changes.
 * **Testing.** The `git` gem's documentation examples run as
   tests through [yard_example_test](https://github.com/main-branch/yard_example_test).
