@@ -15,7 +15,7 @@ I am open to full-time and consulting work. Reach me on
 | Project | What it is |
 | ------- | ---------- |
 | [git](https://github.com/ruby-git/ruby-git) | Ruby's interface to git. It has over 219 million downloads as of December 2026, and averaged over 825,000 a week in the 12 weeks to December 20. More than 700 other gems depend on it. |
-| [process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and kills any that pass their timeout. Can send output to several places at once as the command produces it, such as the terminal, a log file, and your own code. |
+| [process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and kills any that pass their timeout. Can tee output to multiple destinations at once, such as the terminal, a log file, and your own code. |
 | [yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the examples in YARD documentation as tests |
 | [simplecov-rspec](https://github.com/main-branch/simplecov-rspec) | Lists the code that RSpec did not cover |
 | [agent-plugins](https://github.com/jcouball/agent-plugins) | Coding agent skills for testing, writing, and GitHub work |
@@ -57,7 +57,7 @@ systems to track them.
 | ---------- | ----------- |
 | **Git and subprocesses** | |
 | [ruby-git/ruby-git](https://github.com/ruby-git/ruby-git) | The Ruby `git` gem. I am the project lead. |
-| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and, unlike `Open3`, kills any that pass their timeout. Can send output to several places at once as the command produces it, such as the terminal, a log file, and your own code. |
+| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and, unlike `Open3`, kills any that pass their timeout. Can tee output to multiple destinations at once, such as the terminal, a log file, and your own code. |
 | [main-branch/track_open_instances](https://github.com/main-branch/track_open_instances) | Finds objects that were never closed, with the call stack that created them |
 | **Testing** | |
 | [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests, so the examples stay correct. Derived from yard-doctest. |
