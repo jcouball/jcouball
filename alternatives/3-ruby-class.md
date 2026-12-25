@@ -77,6 +77,9 @@ Delivery Architect and Program Manager, I defined enterprise transformation prog
 helped teams carry them out, and wrote code to combine data from many enterprise
 systems to track them.
 
+Before Yahoo, I owned a consulting company. Clients outsourced a wide variety of
+medium-sized projects to us.
+
 ## Open source
 
 I lead or own these projects:
