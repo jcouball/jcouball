@@ -7,7 +7,7 @@ the [`git` gem](https://github.com/ruby-git/ruby-git). It has over 219 million d
 averaged over 825,000 a week in the 12 weeks to December 20.
 
 I am open to full-time and consulting work. Reach me on
-[LinkedIn](LINKEDIN_URL).
+[LinkedIn](https://www.linkedin.com/in/james-couball-76aa268/).
 
 ## Case studies
 

@@ -10,7 +10,7 @@ I design Ruby APIs, build test tools, and automate releases. I also publish the 
 with coding agents.
 
 I am open to full-time and consulting work. Reach me on
-[LinkedIn](LINKEDIN_URL).
+[LinkedIn](https://www.linkedin.com/in/james-couball-76aa268/).
 
 | Project | What it is |
 | ------- | ---------- |

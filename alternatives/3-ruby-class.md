@@ -48,7 +48,7 @@ Yahoo in August 2024, I have released versions 3, 4, 5, and 6. I have also relea
 and tests, review, and CI decide what I merge.
 
 I am open to full-time and consulting work. Reach me on
-[LinkedIn](LINKEDIN_URL).
+[LinkedIn](https://www.linkedin.com/in/james-couball-76aa268/).
 
 ## Tools I use
 

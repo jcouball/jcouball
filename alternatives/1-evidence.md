@@ -7,7 +7,7 @@ downloads as of December 2026, and averaged over 825,000 a week in the 12 weeks 
 major versions of it, plus new tools in Ruby and TypeScript.
 
 I am open to full-time and consulting work. Reach me on
-[LinkedIn](LINKEDIN_URL).
+[LinkedIn](https://www.linkedin.com/in/james-couball-76aa268/).
 
 ## What I can do, and where to check
 
