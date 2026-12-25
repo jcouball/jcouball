@@ -12,9 +12,10 @@ I am open to full-time and consulting work. Reach me on
 
 ### Replacing the core of the git gem
 
-**Problem.** Two classes, `Git::Base` and `Git::Lib`, each depended on the other. Users
-called internal methods because nothing marked the public API, and most tests had to run
-real git commands.
+**Problem.** The `git` gem has about 219 million downloads, and more than 700 other gems
+depend on it, so a breaking change affects a lot of code. Its two core classes, `Git::Base`
+and `Git::Lib`, each depended on the other. Users called internal methods because nothing
+marked the public API, and most tests had to run real git commands.
 
 **Approach.** I [documented the flaws](https://github.com/ruby-git/ruby-git/blob/main/archive/v5-redesign/1_architecture_existing.md)
 and [designed three layers](https://github.com/ruby-git/ruby-git/blob/main/archive/v5-redesign/2_architecture_redesign.md):
