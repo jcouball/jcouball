@@ -6,6 +6,7 @@
 class JamesCouball
   def role         = "Project lead of the git gem"
   def downloads    = 219_000_000 # and counting, as of December 2026
+  def weekly       = 825_000     # average for the 12 weeks to December 20, 2026
   def dependents   = 700         # and counting: other gems that need the git gem
   def available?   = true        # full-time or consulting
 
@@ -38,7 +39,8 @@ end
 ## The same thing in English
 
 I lead the [`git` gem](https://github.com/ruby-git/ruby-git), Ruby's interface to the git command line. It has over 219 million
-downloads as of December 2026, and more than 700 other gems depend on it. Since leaving
+downloads as of December 2026, and averaged over 825,000 a week in the 12 weeks to December 20.
+More than 700 other gems depend on it. Since leaving
 Yahoo in August 2024, I have released versions 3, 4, 5, and 6. I have also released
 [agent-plugins](https://github.com/jcouball/agent-plugins) for Claude Code,
 [yard_example_test](https://github.com/main-branch/yard_example_test) for testing documentation, and

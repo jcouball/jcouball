@@ -3,7 +3,8 @@
 # James Couball
 
 I redesign software that people already depend on, and I automate how it ships. I lead
-the [`git` gem](https://github.com/ruby-git/ruby-git), which has over 219 million downloads as of December 2026.
+the [`git` gem](https://github.com/ruby-git/ruby-git). It has over 219 million downloads as of December 2026, and
+averaged over 825,000 a week in the 12 weeks to December 20.
 
 I am open to full-time and consulting work. Reach me on
 [LinkedIn](LINKEDIN_URL).

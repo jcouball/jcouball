@@ -14,7 +14,7 @@ I am open to full-time and consulting work. Reach me on
 
 | Project | What it is |
 | ------- | ---------- |
-| [git](https://github.com/ruby-git/ruby-git) | Ruby's interface to git. It has over 219 million downloads as of December 2026, and more than 700 other gems depend on it. |
+| [git](https://github.com/ruby-git/ruby-git) | Ruby's interface to git. It has over 219 million downloads as of December 2026, and averaged over 825,000 a week in the 12 weeks to December 20. More than 700 other gems depend on it. |
 | [process_executer](https://github.com/main-branch/process_executer) | Subprocesses with timeouts and output capture |
 | [yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the examples in YARD documentation as tests |
 | [simplecov-rspec](https://github.com/main-branch/simplecov-rspec) | Lists the code that RSpec did not cover |

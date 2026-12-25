@@ -2,8 +2,8 @@
 
 # James Couball
 
-I lead the [`git` gem](https://github.com/ruby-git/ruby-git), which has over 219 million downloads as of December 2026. The gem
-uses several of my other projects.
+I lead the [`git` gem](https://github.com/ruby-git/ruby-git). It has over 219 million downloads as of December 2026, and
+averaged over 825,000 a week in the 12 weeks to December 20. The gem uses several of my other projects.
 
 I am open to full-time and consulting work. Reach me on
 [LinkedIn](LINKEDIN_URL).

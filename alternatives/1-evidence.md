@@ -3,7 +3,7 @@
 # James Couball
 
 I lead the [`git` gem](https://github.com/ruby-git/ruby-git), Ruby's interface to the git command line. It has over 219 million
-downloads as of December 2026. Since leaving Yahoo in August 2024, I have released four
+downloads as of December 2026, and averaged over 825,000 a week in the 12 weeks to December 20. Since leaving Yahoo in August 2024, I have released four
 major versions of it, plus new tools in Ruby and TypeScript.
 
 I am open to full-time and consulting work. Reach me on
