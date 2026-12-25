@@ -35,10 +35,14 @@ Ruby's built-in tools also give little help when a command hangs. `Open3` has no
 you wrap one around it, Ruby still waits for the command to finish.
 
 **Approach.** I moved that work into [process_executer](https://github.com/main-branch/process_executer),
-which extends `Process.spawn` with what was missing. It kills a
-command that passes its timeout and raises an error that says how the command failed. It can
-also tee output to multiple destinations at once, such as the terminal, a log file, and the
-program's own code. When a difference came from a Ruby implementation, I reported it there, or [fixed it in TruffleRuby](https://github.com/truffleruby/truffleruby/pull/2809).
+which extends `Process.spawn` with what was missing. It kills a command that passes its
+timeout and raises an error that says how the command failed. It can also tee output to
+multiple destinations at once, such as the terminal, a log file, and the program's own code.
+With `Process.spawn` alone, getting output into your own code means creating a pipe and
+reading it while the command runs, because a command stalls when its pipe fills up.
+process_executer manages the pipes for you.
+
+When a difference came from a Ruby implementation, I reported it there, or [fixed it in TruffleRuby](https://github.com/truffleruby/truffleruby/pull/2809).
 
 **Result.** The `git` gem now runs its commands through process_executer, which is tested on
 Linux and Windows with MRI and JRuby.
