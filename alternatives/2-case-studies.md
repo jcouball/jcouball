@@ -31,10 +31,14 @@ the breaking changes, and version 6 followed in October.
 
 **Problem.** The `git` gem runs a command for almost everything it does, and
 `Process.spawn` behaves differently across Ruby implementations and operating systems.
+Ruby's built-in tools also give little help when a command hangs. `Open3` has no timeout, and if
+you wrap one around it, Ruby still waits for the command to finish.
 
 **Approach.** I moved that work into [process_executer](https://github.com/main-branch/process_executer),
-which adds timeouts and output capture. When the cause was in a Ruby implementation, I reported
-it there, or [fixed it in TruffleRuby](https://github.com/truffleruby/truffleruby/pull/2809).
+which takes the same arguments as `Process.spawn` and adds what was missing. It kills a
+command that passes its timeout, raises an error that says how the command failed, and sends
+output to any object you can write to, or to several at once, while the command runs. When a
+difference came from a Ruby implementation, I reported it there, or [fixed it in TruffleRuby](https://github.com/truffleruby/truffleruby/pull/2809).
 
 **Result.** The `git` gem now runs its commands through process_executer, which is tested on
 Linux and Windows with MRI and JRuby.
@@ -98,7 +102,7 @@ I lead or own these projects:
 | ---------- | ----------- |
 | **Git and subprocesses** | |
 | [ruby-git/ruby-git](https://github.com/ruby-git/ruby-git) | The Ruby `git` gem. I am the project lead. |
-| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands in a subprocess with timeouts and output capture |
+| [main-branch/process_executer](https://github.com/main-branch/process_executer) | Runs commands from Ruby and kills any that pass their timeout. Ruby's `Open3` has no timeout. Sends output to any object you can write to, or to several at once. |
 | [main-branch/track_open_instances](https://github.com/main-branch/track_open_instances) | Finds objects that were never closed, with the call stack that created them |
 | **Testing** | |
 | [main-branch/yard_example_test](https://github.com/main-branch/yard_example_test) | Runs the `@example` code in YARD docs as tests, so the examples stay correct. Derived from yard-doctest. |
