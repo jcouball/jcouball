@@ -17,8 +17,8 @@ class JamesCouball
       delivery:  ["GitHub Actions", "automated releases"],
       agents:    ["Claude Code", "GitHub Copilot"],
       platforms: ["Linux", "macOS", "Windows", "MRI", "JRuby", "TruffleRuby"],
-      languages: ["Ruby", "SQL", "HTML", "CSS"],
-      have_used: ["Go", "JavaScript", "TypeScript", "Python", "Shell", "PowerShell"] # often through coding agents
+      languages: ["Ruby", "Bash/Zsh", "SQL", "HTML", "CSS"],
+      have_used: ["Go", "JavaScript", "TypeScript", "Python", "PowerShell"] # often through coding agents
     }
   end
 
@@ -54,6 +54,7 @@ I am open to full-time and consulting work. Reach me on
 
 **Proficient:**
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
+<img src="../images/shell.svg" alt="" height="16"> Bash/Zsh ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
 <img src="../images/claude.svg" alt="" height="16"> Claude Code ·
 <img src="../images/copilot.svg" alt="" height="16"> GitHub Copilot ·
@@ -67,7 +68,6 @@ I am open to full-time and consulting work. Reach me on
 <img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
 <img src="../images/python.png" alt="" height="16"> Python ·
-<img src="../images/shell.svg" alt="" height="16"> Shell ·
 <img src="../images/powershell.svg" alt="" height="16"> PowerShell
 
 ## Work history

@@ -45,6 +45,7 @@ Tests, review, and CI decide what I merge.
 
 **Proficient:**
 <img src="../images/ruby.png" alt="" height="16"> Ruby ·
+<img src="../images/shell.svg" alt="" height="16"> Bash/Zsh ·
 <img src="../images/github.png" alt="" height="16"> GitHub Actions ·
 <img src="../images/claude.svg" alt="" height="16"> Claude Code ·
 <img src="../images/copilot.svg" alt="" height="16"> GitHub Copilot ·
@@ -58,7 +59,6 @@ Tests, review, and CI decide what I merge.
 <img src="../images/javascript.png" alt="" height="16"> JavaScript ·
 <img src="../images/typescript.svg" alt="" height="16"> TypeScript ·
 <img src="../images/python.png" alt="" height="16"> Python ·
-<img src="../images/shell.svg" alt="" height="16"> Shell ·
 <img src="../images/powershell.svg" alt="" height="16"> PowerShell
 
 ## Work history
